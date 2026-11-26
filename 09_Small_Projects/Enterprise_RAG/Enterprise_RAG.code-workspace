@@ -4,7 +4,10 @@
 			"path": "."
 		},
 		{
-			"path": "../../13_RAG"
+			"path": "../../02_GenAI"
+		},
+		{
+			"path": "../../03_Coding_Problems"
 		}
 	],
 	"settings": {}
