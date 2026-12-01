@@ -22,9 +22,6 @@ class Solution:
             return False
 
 
-        
-
-
 s="anagram"
 t="nagaram"
 solution=Solution()
