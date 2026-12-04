@@ -8,17 +8,25 @@ STOP_WORDS = {"the", "a", "an", "and", "of", "to", "is", "it", "in"}
 
 class ReviewAnalytics:
     def __init__(self):
-        pass
+        self.word_counts = {}
 
     def add_review(self, text):
         """Count the words in a review. Return how many words were counted."""
-        for word in text:
-            print(word)
-            
+        words = re.findall(r"[a-z0-9]+", text.lower())
+        counted = 0
+        for word in words:
+            if len(word) < 2 or word in STOP_WORDS:
+                continue
+            self.word_counts[word] = self.word_counts.get(word, 0) + 1
+            counted += 1
+        return counted
 
     def get_top_words(self, k):
         """Return a list of (word, count) for the k most frequent words."""
-        pass
+        return sorted(
+            self.word_counts.items(),
+            key=lambda item: (-item[1], item[0]),
+        )[:max(k, 0)]
 
 
 def main():

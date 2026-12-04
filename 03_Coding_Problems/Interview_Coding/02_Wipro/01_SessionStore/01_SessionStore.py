@@ -1,4 +1,3 @@
-
 import sys
 
 class SessionStore:
@@ -9,6 +8,7 @@ class SessionStore:
         if session_id in self.sessions:
             return False
         self.sessions[session_id] = (user, created_at)
+        print(self.sessions)
         return True
 
     def purge_expired(self, now, max_age):
@@ -29,7 +29,9 @@ class SessionStore:
 def main():
     store = SessionStore()
     for line in sys.stdin:
+        
         p = line.split()
+        print(p)
         if not p:
             continue
         if p[0] == "CREATE":

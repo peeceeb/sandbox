@@ -1,4 +1,4 @@
-// python
+
 import sys
 
 
@@ -24,7 +24,7 @@ class LeagueTable:
     def get_table(self):
         return sorted(
             self.points,
-            key=lambda t: (-self.points[t], -self.goal_diff[t], t)
+            key=lambda t: (-self.points[t], -self.goal_diff[t], t) ##Remember
         )
 
 
