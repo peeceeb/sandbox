@@ -15,18 +15,18 @@ REGULATORY_BODIES = {
     "EIOPA": "https://www.eiopa.europa.eu",
     "ESMA": "https://www.esma.europa.eu",
 }
+
+
 API_VERSION = "1.0.0"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 
 ARTICLE_RE = re.compile(r"<article class=\"teaser\".*?</article>", re.IGNORECASE | re.DOTALL)
-TITLE_RE = re.compile(
-    r"<h4[^>]*teaser__title[^>]*>\s*<a[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>",
-    re.IGNORECASE | re.DOTALL,
-)
+TITLE_RE = re.compile(r"<h4[^>]*teaser__title[^>]*>\s*<a[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>",re.IGNORECASE | re.DOTALL,)
 TAG_RE = re.compile(r"link-icon--tag\"[^>]*>(.*?)</(?:div|span)>", re.IGNORECASE | re.DOTALL)
 CALENDAR_RE = re.compile(r"link-icon--calendar\"[^>]*>(.*?)</(?:div|span)>", re.IGNORECASE | re.DOTALL)
 DATE_TEXT_RE = re.compile(r"(\d{1,2}\s+[A-Za-z]+\s+\d{4}|\d{1,2}/\d{1,2}/\d{4})")
 STRIP_TAGS_RE = re.compile(r"<[^>]+>")
+
 PUBLICATION_LINK_RE = re.compile(
     r"<h4[^>]*>\s*<a[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>",
     re.IGNORECASE | re.DOTALL,
