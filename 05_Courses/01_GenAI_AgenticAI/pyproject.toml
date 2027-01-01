@@ -1,0 +1,29 @@
+[project]
+name = "01-genai-agenticai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "peeceeb", email = "bagal.prasanna@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain==1.4.3",
+    "langchain-google-genai==4.4.0",
+    "langchain-groq==1.1.3",
+    "langgraph==1.2.14",
+    "numpy>=2.6.0",
+    "python-dotenv==1.2.4",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+01-genai-agenticai = "_01_genai_agenticai:main"
+
+[tool.uv.build-backend]
+module-name = "_01_genai_agenticai"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

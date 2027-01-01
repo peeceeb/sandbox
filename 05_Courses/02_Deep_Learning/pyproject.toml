@@ -1,7 +1,7 @@
 [project]
-name = "week11-tensorflow"
+name = "Dl_Course"
 version = "0.1.0"
-description = "Add your description here"
+description = "All the programs by Krish Naik from DL course"
 readme = "README.md"
 authors = [
     { name = "peeceeb", email = "bagal.prasanna@gmail.com" }
